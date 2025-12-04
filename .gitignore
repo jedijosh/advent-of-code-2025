@@ -1,0 +1,6 @@
+input.txt
+output.txt
+build/
+node_modules/
+.vscode/
+day14/*.txt
