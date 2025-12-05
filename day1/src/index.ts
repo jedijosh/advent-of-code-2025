@@ -57,5 +57,3 @@ export async function solution ( filename : string, partNumber: number) {
 // solution(dataFolder + '/tests/input2.txt', 2)
 solution(dataFolder + '/input.txt', 2)
     .then(answer => console.log('answer:', answer))
-    // 6835 is too low
-    // 8026 is too high
