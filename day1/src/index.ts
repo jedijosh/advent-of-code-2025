@@ -1,5 +1,6 @@
-import { parseFileIntoArrayOfLines } from './utils'
-const dataFolder = '/mnt/c/Users/joshs/code/advent-of-code-2025-data/day1/data'
+import { parseFileIntoArrayOfLines } from '../../utils'
+const dayNumber = require('../package.json').name
+const dataFolder = `/mnt/c/Users/joshs/code/advent-of-code-2025-data/${dayNumber}/data`
 
 const LOGGING = false
 

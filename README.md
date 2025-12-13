@@ -1,1 +1,1 @@
-* 
+* Day 4 - go back and refactor finding adjacent points into a function within the Grid class?

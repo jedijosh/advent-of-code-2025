@@ -1,6 +1,7 @@
 import { solution } from '../src/index'
 
-const dataFolder = '/mnt/c/Users/joshs/code/advent-of-code-2025-data/day1/data'
+const dayNumber = require('../package.json').name
+const dataFolder = `/mnt/c/Users/joshs/code/advent-of-code-2025-data/${dayNumber}/data`
 
 describe('test solution', () => {
     it('result should be 3 with sample data', async () => {
